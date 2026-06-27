@@ -1,0 +1,78 @@
+name: Sync Discogs CTT Queue
+
+on:
+  schedule:
+    - cron: '0 6 * * *'  # Daily at 6am UTC
+  workflow_dispatch:       # Manual trigger
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch Discogs CTT Queue
+        env:
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+        run: |
+          python3 << 'EOF'
+          import urllib.request
+          import json
+          import os
+
+          token = os.environ['DISCOGS_TOKEN']
+          username = 'consumethetangible'
+          folder_id = '9413516'
+
+          all_releases = []
+          page = 1
+
+          while True:
+              url = f'https://api.discogs.com/users/{username}/collection/folders/{folder_id}/releases?page={page}&per_page=100'
+              req = urllib.request.Request(url)
+              req.add_header('Authorization', f'Discogs token={token}')
+              req.add_header('User-Agent', 'CTT-Weekly-Digest/1.0')
+
+              with urllib.request.urlopen(req) as response:
+                  data = json.loads(response.read())
+
+              releases = data.get('releases', [])
+              pages = data.get('pagination', {}).get('pages', 1)
+
+              for r in releases:
+                  info = r.get('basic_information', {})
+                  all_releases.append({
+                      'id': r.get('id'),
+                      'artist': ', '.join([a['name'] for a in info.get('artists', [])]),
+                      'title': info.get('title'),
+                      'year': info.get('year'),
+                      'format': ', '.join([f['name'] for f in info.get('formats', [])]),
+                      'label': ', '.join([l['name'] for l in info.get('labels', [])]),
+                      'genres': info.get('genres', []),
+                      'styles': info.get('styles', []),
+                      'date_added': r.get('date_added')
+                  })
+
+              print(f'Page {page}/{pages}: fetched {len(releases)} releases')
+
+              if page >= pages:
+                  break
+              page += 1
+
+          with open('ctt-queue.json', 'w') as f:
+              json.dump(all_releases, f, indent=2)
+
+          print(f'Total: {len(all_releases)} releases written to ctt-queue.json')
+          EOF
+
+      - name: Commit and push
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add ctt-queue.json
+          git diff --staged --quiet || git commit -m "Update CTT Queue from Discogs [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+          git push
