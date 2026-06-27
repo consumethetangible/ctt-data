@@ -1,1 +1,386 @@
-[]
+[
+  {
+    "id": 2428438,
+    "artist": "The Brian Jonestown Massacre",
+    "title": "Take It From The Man!",
+    "year": 2010,
+    "format": "Vinyl, Vinyl, All Media",
+    "label": "A Records (4)",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Garage Rock"
+    ],
+    "date_added": "2026-04-05T12:14:11-07:00"
+  },
+  {
+    "id": 37378047,
+    "artist": "Elder (2)",
+    "title": "Through Zero",
+    "year": 2026,
+    "format": "All Media, Vinyl, Vinyl",
+    "label": "Blues Funeral Recordings",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Psychedelic Rock",
+      "Stoner Rock"
+    ],
+    "date_added": "2026-06-11T04:56:03-07:00"
+  },
+  {
+    "id": 11203249,
+    "artist": "Birth Control",
+    "title": "Backdoor Possibilities + Figure Out The Weather",
+    "year": 2017,
+    "format": "Vinyl",
+    "label": "Boutique (2)",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Krautrock",
+      "Prog Rock",
+      "Symphonic Rock"
+    ],
+    "date_added": "2026-03-24T04:53:27-07:00"
+  },
+  {
+    "id": 36960768,
+    "artist": "Thundercat",
+    "title": "Distracted",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Brainfeeder",
+    "genres": [
+      "Electronic",
+      "Hip Hop",
+      "Jazz",
+      "Funk / Soul"
+    ],
+    "styles": [
+      "Hip Hop"
+    ],
+    "date_added": "2026-04-05T11:31:25-07:00"
+  },
+  {
+    "id": 26847863,
+    "artist": "Thee Oh Sees",
+    "title": "Dog Poison",
+    "year": 2023,
+    "format": "Vinyl",
+    "label": "Castle Face Records",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Garage Rock",
+      "Folk Rock"
+    ],
+    "date_added": "2026-03-17T08:11:54-07:00"
+  },
+  {
+    "id": 36927489,
+    "artist": "Hellripper",
+    "title": "Coronach",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Century Media",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Black Metal",
+      "Thrash"
+    ],
+    "date_added": "2026-04-05T12:05:23-07:00"
+  },
+  {
+    "id": 36616267,
+    "artist": "Mitski",
+    "title": "Nothing's About To Happen To Me",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Dead Oceans",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Indie Rock"
+    ],
+    "date_added": "2026-04-05T11:30:49-07:00"
+  },
+  {
+    "id": 35857402,
+    "artist": "Thee Oh Sees",
+    "title": "Live At The Broad",
+    "year": 2025,
+    "format": "Vinyl, Vinyl, All Media",
+    "label": "Deathgod Records",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Experimental",
+      "Psychedelic Rock"
+    ],
+    "date_added": "2026-03-17T08:43:14-07:00"
+  },
+  {
+    "id": 6869007,
+    "artist": "Sleep",
+    "title": "Sleep's Holy Mountain",
+    "year": 2015,
+    "format": "Vinyl",
+    "label": "Earache",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Stoner Rock"
+    ],
+    "date_added": "2026-03-17T16:59:07-07:00"
+  },
+  {
+    "id": 15081560,
+    "artist": "The Stooges",
+    "title": "The Stooges (John Cale Mix)",
+    "year": 2020,
+    "format": "Vinyl",
+    "label": "Elektra, Elektra",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Garage Rock"
+    ],
+    "date_added": "2026-04-05T12:04:12-07:00"
+  },
+  {
+    "id": 36751249,
+    "artist": "Converge",
+    "title": "Love Is Not Enough ",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Epitaph, Deathwish",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Post-Hardcore",
+      "Metalcore",
+      "Mathcore"
+    ],
+    "date_added": "2026-04-30T08:37:51-07:00"
+  },
+  {
+    "id": 36772654,
+    "artist": "Bosse-De-Nage",
+    "title": "Hidden Fires Burn Hottest",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Flenser Records",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Black Metal",
+      "Experimental"
+    ],
+    "date_added": "2026-03-17T09:07:17-07:00"
+  },
+  {
+    "id": 36754642,
+    "artist": "Johnny Blue Skies, The Dark Clouds (2)",
+    "title": "Mutiny After Midnight",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "High Top Mountain Records, Atlantic Outpost",
+    "genres": [
+      "Rock",
+      "Folk, World, & Country"
+    ],
+    "styles": [],
+    "date_added": "2026-04-05T12:10:12-07:00"
+  },
+  {
+    "id": 37313667,
+    "artist": "Wooden Shjips",
+    "title": "Dos",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Holy Mountain",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Stoner Rock",
+      "Psychedelic Rock"
+    ],
+    "date_added": "2026-06-15T05:12:34-07:00"
+  },
+  {
+    "id": 32987658,
+    "artist": "Clouds Taste Satanic",
+    "title": "Birmingham 2024",
+    "year": 2025,
+    "format": "Vinyl",
+    "label": "Kinda Like Music",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Doom Metal",
+      "Sludge Metal",
+      "Stoner Rock"
+    ],
+    "date_added": "2026-04-05T11:32:26-07:00"
+  },
+  {
+    "id": 36733915,
+    "artist": "Clouds Taste Satanic",
+    "title": "Berlin 2023",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Kinda Like Music",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Doom Metal",
+      "Sludge Metal",
+      "Stoner Rock"
+    ],
+    "date_added": "2026-04-05T11:32:16-07:00"
+  },
+  {
+    "id": 16479144,
+    "artist": "Santana",
+    "title": "Abraxas",
+    "year": 2020,
+    "format": "Vinyl",
+    "label": "Legacy, Columbia",
+    "genres": [
+      "Rock",
+      "Latin"
+    ],
+    "styles": [
+      "Classic Rock"
+    ],
+    "date_added": "2026-04-05T11:56:36-07:00"
+  },
+  {
+    "id": 26460485,
+    "artist": "Clouds Taste Satanic",
+    "title": "Tales Of Demonic Possession",
+    "year": 2023,
+    "format": "Vinyl",
+    "label": "Majestic Mountain Records",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Doom Metal",
+      "Stoner Rock"
+    ],
+    "date_added": "2026-04-05T11:32:57-07:00"
+  },
+  {
+    "id": 25587538,
+    "artist": "Yo La Tengo",
+    "title": "Fade",
+    "year": 0,
+    "format": "Vinyl",
+    "label": "Matador, Matador",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Indie Rock"
+    ],
+    "date_added": "2026-06-15T05:10:53-07:00"
+  },
+  {
+    "id": 36011152,
+    "artist": "Witch (3)",
+    "title": "Lazy Bones!!",
+    "year": 2025,
+    "format": "Vinyl",
+    "label": "Now-Again Records, Now-Again Records, Now-Again Records",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Psychedelic Rock"
+    ],
+    "date_added": "2026-04-05T11:39:17-07:00"
+  },
+  {
+    "id": 36693022,
+    "artist": "Testament (2)",
+    "title": "Souls Of Black",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Nuclear Blast Records, Nuclear Blast Records",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Thrash"
+    ],
+    "date_added": "2026-03-17T08:19:55-07:00"
+  },
+  {
+    "id": 36926526,
+    "artist": "Sunn O)))",
+    "title": "Sunn O)))",
+    "year": 2026,
+    "format": "Vinyl",
+    "label": "Sub Pop",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Doom Metal",
+      "Drone",
+      "Noise"
+    ],
+    "date_added": "2026-04-05T12:06:54-07:00"
+  },
+  {
+    "id": 11430045,
+    "artist": "Kaipa",
+    "title": "Solo",
+    "year": 2018,
+    "format": "Vinyl, CD, All Media",
+    "label": "Tempus Fugit, Tempus Fugit",
+    "genres": [
+      "Rock"
+    ],
+    "styles": [
+      "Prog Rock",
+      "Symphonic Rock"
+    ],
+    "date_added": "2026-04-15T08:25:41-07:00"
+  },
+  {
+    "id": 3051944,
+    "artist": "Funkadelic",
+    "title": "Funkadelic",
+    "year": 0,
+    "format": "Vinyl",
+    "label": "Westbound Records",
+    "genres": [
+      "Rock",
+      "Funk / Soul"
+    ],
+    "styles": [
+      "Psychedelic Rock",
+      "Funk",
+      "P.Funk"
+    ],
+    "date_added": "2026-04-15T07:06:02-07:00"
+  }
+]
